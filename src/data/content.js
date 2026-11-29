@@ -7,8 +7,7 @@ export const designer = {
   whatsapp: "+251 93 151 1015",
   intro:
     "I design bold identities, tactile packaging, and digital systems for brands that want to feel unforgettable.",
-  portrait:
-    "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80",
+  portrait: "/profile.jpg",
   socials: {
     instagram: "https://instagram.com",
     behance: "https://behance.net",

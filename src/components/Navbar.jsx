@@ -36,7 +36,7 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
         <a href="#home" className="font-display text-lg font-bold tracking-tight">
-          AVA<span className="text-ember">.</span>
+          Jossi<span className="text-ember">.</span>
         </a>
 
         <ul className="hidden items-center gap-8 md:flex">
