@@ -1,10 +1,13 @@
+// Single source of truth for all site copy. Edit here, not in the components.
+
 export const designer = {
   name: "Yosef Nibrete",
+  nickname: "Jossi",
   role: "Graphic Designer & Brand Strategist",
   location: "Brooklyn, NY",
   email: "josephnibrete@gmail.com",
   phone: "+251 93 151 1015",
-  whatsapp: "+251 93 151 1015",
+  whatsapp: "251931511015", // digits only, country code first (no "+" or spaces)
   intro:
     "I design bold identities, tactile packaging, and digital systems for brands that want to feel unforgettable.",
   portrait: "/profile.jpg",
@@ -36,30 +39,11 @@ export const about = {
     "Motion graphics",
     "Campaign design",
   ],
-  tools: [
-    { name: "Photoshop", level: 95 },
-    { name: "Illustrator", level: 98 },
-    { name: "Figma", level: 92 },
-    { name: "InDesign", level: 88 },
-    { name: "After Effects", level: 78 },
-    { name: "Procreate", level: 84 },
-  ],
+  tools: ["Photoshop", "Illustrator", "Figma", "InDesign", "After Effects", "Procreate"],
   experience: [
-    {
-      year: "2022 — Now",
-      title: "Independent Design Director",
-      place: "Laurent Studio",
-    },
-    {
-      year: "2019 — 2022",
-      title: "Senior Brand Designer",
-      place: "Atelier North",
-    },
-    {
-      year: "2016 — 2019",
-      title: "Graphic Designer",
-      place: "Maison Print Co.",
-    },
+    { year: "2022 — Now", title: "Independent Design Director", place: "Laurent Studio" },
+    { year: "2019 — 2022", title: "Senior Brand Designer", place: "Atelier North" },
+    { year: "2016 — 2019", title: "Graphic Designer", place: "Maison Print Co." },
   ],
 };
 
@@ -156,8 +140,7 @@ export const projects = [
     client: "Orbit Atelier",
     image:
       "https://images.unsplash.com/photo-1626785774573-d2d897836395?auto=format&fit=crop&w=1200&q=80",
-    summary:
-      "A geometric wordmark and motion-ready symbol for an architecture studio.",
+    summary: "A geometric wordmark and motion-ready symbol for an architecture studio.",
   },
   {
     id: "pulse-social",

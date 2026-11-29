@@ -1,16 +1,30 @@
-# React + Vite
+# Yosef Nibrete — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A single-page designer portfolio built with React, Vite and Tailwind CSS v4.
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev      # local dev server
+npm run build    # production build in /dist
+npm run preview  # preview the production build
+```
 
-## React Compiler
+## Edit your content
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+All text, links and projects live in **`src/data/content.js`**. Components never contain copy.
 
-## Expanding the Oxlint configuration
+- `designer.whatsapp` must be digits only with the country code (e.g. `251931511015`).
+- Project images are Unsplash placeholders. Replace each `image` with your own mockups
+  (put files in `public/` and use `/your-file.jpg`).
+- `about`, `experience` and `stats` are placeholder text. Replace them with your real details.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Light / dark theme
+
+Colors are semantic tokens (`bg`, `surface`, `fg`, `muted`, `line`, `accent`, `panel`) defined once in
+`src/index.css`, with a dark override under `:root[data-theme="dark"]`.
+
+- First visit follows the visitor's system setting; the navbar toggle saves their choice.
+- A tiny inline script in `index.html` applies the theme before first paint, so there is no flash.
+- To change the palette, edit the variables in `src/index.css`. No component changes needed.

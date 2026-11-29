@@ -9,10 +9,9 @@ export default function Button({
 }) {
   const styles = {
     primary:
-      "bg-ember text-white hover:bg-ember-dark hover:-translate-y-0.5 shadow-[0_12px_30px_-12px_rgba(255,92,57,0.8)]",
-    dark: "bg-ink text-cream hover:bg-ink-soft hover:-translate-y-0.5",
-    ghost:
-      "border border-ink/15 bg-transparent text-ink hover:border-ink hover:bg-ink hover:text-cream",
+      "bg-accent-strong text-white hover:brightness-110 hover:-translate-y-0.5 shadow-[0_12px_30px_-12px_rgba(210,61,28,0.8)]",
+    dark: "bg-fg text-bg hover:opacity-90 hover:-translate-y-0.5",
+    ghost: "border border-line bg-transparent text-fg hover:border-fg hover:bg-fg hover:text-bg",
   };
 
   return (

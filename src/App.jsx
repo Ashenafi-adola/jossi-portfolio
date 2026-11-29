@@ -11,8 +11,11 @@ import WhatsAppButton from "./components/WhatsAppButton";
 export default function App() {
   return (
     <>
+      <a href="#main" className="skip-link">
+        Skip to content
+      </a>
       <Navbar />
-      <main>
+      <main id="main">
         <Hero />
         <Marquee />
         <About />

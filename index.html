@@ -4,17 +4,45 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yosef Nibrete — Graphic Designer &amp; Brand Strategist</title>
     <meta
       name="description"
-      content="Ava Laurent — graphic designer specializing in brand identity, packaging, and digital design."
+      content="Yosef Nibrete is a graphic designer and brand strategist specializing in logo design, brand identity, packaging, posters, and digital design."
     />
+    <meta name="theme-color" content="#f4efe6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Yosef Nibrete — Graphic Designer &amp; Brand Strategist" />
+    <meta
+      property="og:description"
+      content="Bold identities, tactile packaging, and digital systems for brands that want to feel unforgettable."
+    />
+    <meta property="og:image" content="/profile.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Apply the saved / system theme before first paint to avoid a flash -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme =
+            stored === "light" || stored === "dark"
+              ? stored
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "dark" ? "#0c0c0b" : "#f4efe6");
+        } catch (e) {}
+      })();
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <title>Joseph Nibrete — Graphic Designer</title>
   </head>
   <body>
     <div id="root"></div>
